@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velvet Hour — a moonlit glasshouse heist</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #050d16;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  #game {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    box-shadow: 0 0 60px rgba(60, 140, 190, 0.35);
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
